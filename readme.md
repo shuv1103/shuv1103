@@ -18,7 +18,7 @@ AI Engineer who builds agentic workflows, RAG pipelines and the backend systems 
 
 - Built **multi-agent LangGraph workflows** and **custom MCP tools** for an enterprise client at **Virtusa**
 - Building production-ready **RAG system** with evaluation, tracing, and guardrails
-- Strong backend base: REST APIs, auth, queues, event-driven and serverless pipelines on **AWS / GCP**
+- Strong backend base: REST APIs, auth, queues, event-driven and serverless pipelines on **AWS**
 - 🎯 **Open to AI Engineer / Agentic AI Engineer / Gen AI Engineer / Backend Engineer roles** in the US, full-time, no sponsorship required
 
 ---
