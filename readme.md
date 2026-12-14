@@ -6,7 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Shuvradip_Sarma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN-HANDLE)
 [![Email](https://img.shields.io/badge/Email-sarmashuvradip@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sarmashuvradip@gmail.com)
-![Location](https://img.shields.io/badge/New_Jersey,_USA-No_Sponsorship_Needed-2EA043?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Location](https://img.shields.io/badge/New_Jersey,_USA-0071BC?style=for-the-badge&logo=googlemaps&logoColor=white)
 
 </div>
 
@@ -19,7 +19,7 @@ AI Engineer who builds agentic workflows, RAG pipelines and the backend systems 
 - Built **multi-agent LangGraph workflows** and **custom MCP tools** for an enterprise client at **Virtusa**
 - Building production-ready **RAG system** with evaluation, tracing, and guardrails
 - Strong backend base: REST APIs, auth, queues, event-driven and serverless pipelines on **AWS**
-- 🎯 **Open to AI Engineer / Agentic AI Engineer / Gen AI Engineer / Backend Engineer roles** in the US, full-time, no sponsorship required
+- 🎯 **Open to AI Engineer / Agentic AI Engineer / Gen AI Engineer / Backend Engineer roles** in the US, full-time, no visa sponsorship required
 
 ---
 
